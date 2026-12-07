@@ -1,0 +1,26 @@
+nav{
+    background-color: pink;
+    height: 100px;
+}
+header{
+    background-color: purple;
+    height: 250px;
+}
+.product{
+    background-color: hotpink;
+    height: 200px;
+    width: 300px;
+}
+#logo{
+    background-color: indigo;
+}
+li{
+    background-color: red;
+}
+*{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+.product,header{
+    text-align: center;
+}

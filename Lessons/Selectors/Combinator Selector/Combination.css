@@ -1,0 +1,49 @@
+*{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;    
+}
+nav{
+    background-color: darkred;
+}
+/* Decendent Selector */
+nav h1{
+    color: white;
+}
+nav ul li{
+    color: white;
+    list-style: none;
+}
+section #l6{
+    background-color: olive;
+}
+/* Direct Child Selector */
+main > h1{
+    text-align: center;
+    text-transform: capitalize;
+}
+main > ol > li{
+    font-size: 21px;
+}
+section > ul > #l4{
+    background-color: olive;
+}
+#box0>h1{
+    background-color: green;
+}
+#box2>h1{
+    background-color: red;
+}
+#box1>h1{
+    background-color: yellow;
+}
+/* Adjuscent Sibling Selector */
+section #l4+li{
+    background-color: green;
+} 
+/* General Sibling */
+section #l6 ~ li{
+    background-color: limegreen;
+}
+main #l1 ~ li{
+    background-color: darkolivegreen;
+}
+

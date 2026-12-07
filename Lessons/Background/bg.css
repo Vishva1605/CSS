@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: orange;
+    /* 0deg; any degree at clock wise start from center of bottom */
+    /* to top
+    to bottom
+    to top left
+    to top right
+    to bottom left
+    to bottom right */
+    /* background-image: linear-gradient(45deg,indigo,purple,plum); */
+    /* background-image: radial-gradient(circle at bottom left,blue,red,yellow,green); */
+    /* circle, circle at top, circle at bottom, circle at top right, circle at bottom right,  */
+    /* background-image: conic-gradient(red,yellow,green); */
+    /* background: linear-gradient(lightblue,lightgreen,pink); */
+    background-image: url("./src/images (1).jpg");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-attachment: fixed;
+    height: 200vh;
+}

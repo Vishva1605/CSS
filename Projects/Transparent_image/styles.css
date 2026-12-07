@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+main{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows: repeat(3,300px);
+}
+h1{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: capitalize;
+    margin: 15px;
+    font-size: xx-large;
+    font-weight: 500;
+}
+p{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 10px;
+    font-size: small;
+    font-weight: 600;
+    border-top: 2px solid white;
+    padding-top:15px;
+    margin: 10px;
+}
+#section1{
+    background-image: url(./src/pic01.jpg);
+    background-size: cover;
+}
+#section2{
+    grid-column: span 2;
+    background-image: url(./src/pic02.jpg);
+    background-size: cover;
+}
+#section3{
+    grid-column: span 2;
+    background-image: url(./src/pic03.jpg);
+    background-size: cover;
+}
+#section4{
+    background-image: url(./src/pic04.jpg);
+    background-size: cover;
+}
+#section5{
+    background-image: url(./src/pic05.jpg);
+    background-size: cover;
+}
+#section6{
+    grid-column: span 2;
+    background-image: url(./src/pic06.jpg);
+    background-size: cover;
+}
+article{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 50px;
+    transition: 1s;
+}
+#article1{
+    background-color: #7ac0d7e3;
+    &:hover{
+        background-color: transparent;
+    }
+}
+#article2{
+    background-color: rgba(238, 130, 238, 0.5);
+    &:hover{
+        background-color: transparent;
+    }
+}
+#article3{
+    background-color: rgba(255, 0, 0, 0.5);
+    &:hover{
+        background-color: transparent;
+    }
+}
+#article4{
+    background-color: rgba(255, 166, 0, 0.5);
+    &:hover{
+        background-color: transparent;
+    }
+}
+#article5{
+    background-color: rgba(0, 0, 255, 0.5);
+    &:hover{
+        background-color: transparent;
+    }
+}
+#article6{
+    background-color: rgba(144, 238, 144, 0.5);
+    &:hover{
+        background-color: transparent;
+    }
+}

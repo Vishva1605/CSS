@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* div{
+    display: flex;
+}
+h1{
+    background-color: orange;
+    width: 400px;
+}
+a{
+    background-color: black;
+    color: white;
+    width: 200px;
+}
+button{
+    background-color: green;
+    width: 100px;
+} */
+/* header{
+    display: flex;
+    background-color: burlywood;
+    gap: 20px;
+    padding: 20px;
+    justify-content: space-evenly;
+} */
+/* footer{
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+    padding: 20px;
+    background-color: orange;
+}
+h3{
+    background-color: green;
+    width: 100%;
+} */
+nav{
+    display: flex;
+    background-color: lightblue;
+    padding: 10px;
+    justify-content: space-between;
+}
+div{
+    display: flex;
+    /* background-color: blueviolet; */
+    gap: 20px;
+}

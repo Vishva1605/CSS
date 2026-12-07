@@ -1,0 +1,64 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+Main{
+    background-color: darkred;
+    height: 500px;
+    width: 400px;
+    color:white;
+    /* padding: 10px; */
+    /* padding: 10px 20px; */
+    /* padding: 10px 20px 30px; */
+    /* padding: 10px 20px 30px 40px; */
+    /* padding-top: 10px;
+    padding-left: 20px;
+    padding-bottom: 30px;
+    padding-right: 40px; */
+    border: 3px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+Main>h2{
+    border: 3px solid white;
+    margin-bottom: 10px;
+}
+Main>p{
+    border: 3px solid black;
+}
+section{
+    background-color: red;
+    height: 200px;
+    width: 300px;
+    padding: 15px 20px;
+    margin: 10px auto;
+    /* border-width: 10px;
+    border-style: solid;
+    border-color: black; */
+    border-top: 5px solid black;
+    border-right: 5px dashed blue;
+    border-bottom: 5px double yellow;
+    border-left: 5px dotted green;
+    border-radius: 10px;
+}
+.circle{
+    height: 500px;
+    width: 500px;
+    background-color: purple;
+    margin: 10px auto;
+    border-radius: 50%;
+}
+.box1,.box2{
+    height: 200px;
+    width: 300px;
+    border: 10px solid black;
+    margin: 30px auto;
+}
+.box1{
+    background-color: pink;
+    padding: 20px;
+}
+.box2{
+    background-color: purple;
+}

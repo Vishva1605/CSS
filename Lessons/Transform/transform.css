@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.outer{
+    background: linear-gradient(red,yellow);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+#box1{
+    background-color: lightblue;
+    transition: all 1.5s ease-in;
+    &:hover{
+        /* transform: rotate(45deg); */
+        transform: rotate(90deg);
+    }
+}
+#box2{
+    background-color: lightgreen;
+    transition: all 1.5s ease-in;
+    &:hover{
+        transform: scale(1.5);
+    }
+}
+#box3{
+    background-color: lightpink;
+    transition: all 1.5s ease-in;
+    &:hover{
+        /* transform: translate(100px,0px); */
+        /* transform: translate(-100px,-100px); */
+        transform: translateX(100px);
+    }
+}
+#box4{
+    background-color: lightcoral;
+    transition: all 1.5s ease-in;
+    &:hover{
+        transform:skew(360deg);
+    }
+}

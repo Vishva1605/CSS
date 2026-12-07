@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    padding: 0px 10px;
+}
+nav{
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    border: 2px solid black;
+    position: sticky;
+    left: 0;
+    top: 0;
+    background-color: gray;
+}
+a{
+    color: white;
+    font-weight: 700;
+}
+p{
+    text-align: justify;
+    &::first-letter{
+        text-transform: uppercase;
+        font-size: xx-large;
+    }
+}
+img{
+    height: 30vh;
+    position: fixed;
+    top: 70vh;
+    left: 88vw;
+}
+

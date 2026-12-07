@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: darkmagenta;
+    align-items: center;
+}
+#nav1{
+    padding: 20px;
+}
+#nav2{
+    display: flex;
+    gap: 15px;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: violet;
+    height: 400px;
+}
+main>h1{
+    margin: 20px;
+    text-transform: capitalize;
+}
+span{
+    color : green
+}
+section{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    background-color: blueviolet;
+}
+section>div{
+    height: 150px;
+    width: 150px;
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+}

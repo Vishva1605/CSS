@@ -1,0 +1,99 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+main{
+    display: flex;
+    background-color: green;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    background-color: white;
+    height: 500px;
+    width: 700px;
+    box-shadow: 0px 0px 10px black;
+    border-radius: 18px;
+    padding: 32px 64px;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    margin: 20px;
+}
+form>input{
+    display: block;
+    width: 100%;
+    padding: 18px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+.subfooter{
+    display: flex;
+}
+.footer{
+    display: flex;
+    margin: 25px 0px;
+    justify-content: space-between;
+}
+#signin{
+    padding: 15px 20px;
+    margin: 10px;
+    background-color: green;
+    border-radius: 30px;
+}
+form>p{
+    margin: 10px;
+}
+span{
+    color: rgb(39, 102, 9);
+}
+.subfooter>input{
+    margin-right: 5px;
+    height: 15px;
+    width: 15px;
+}
+a{
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+nav,.nav1,.nav2{
+    display: flex;
+}
+#logo{
+    height: 100px;
+}
+#locator{
+    height:20px;
+}
+nav{
+    justify-content: space-between;
+}
+.nav1{
+    gap: 20px;
+}
+h4{
+    margin-top: 50px;
+}
+.nav2{
+    padding: 50px;
+    gap: 20px;
+}
+#button1{
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    padding: 5px;
+}
+#button2{
+    background-color: white;
+    color: green;
+    border: 1px solid green;
+    border-radius: 15px;
+    padding: 5px;
+}

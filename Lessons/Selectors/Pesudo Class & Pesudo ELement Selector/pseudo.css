@@ -1,0 +1,113 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); */
+
+nav{
+    background-color: darkred;
+    height: 120px;
+}
+nav h1{
+    color: white;
+    letter-spacing: 2px;
+}
+/* Pseudo Class Selector */
+nav h1:hover{
+    color: black;
+    letter-spacing: 5px;
+}
+nav button:hover{
+    background-color: black;
+    color: white;
+}
+nav>button:active{
+    background-color: purple;
+    color: pink;
+}
+Main{
+    background-color: skyblue;
+}
+Main h1{
+    text-align: center;
+    color: white;
+    letter-spacing: 1.5px;
+    text-shadow: 5px 5px 3px black;
+    text-transform: capitalize;
+}
+Main h1:hover{
+    text-decoration: underline;
+}
+Main li{
+    list-style: none;
+    font-size: 21px;
+}
+Main li:nth-child(2n){
+    background-color: darkorchid;
+}
+Main li:nth-child(2n+1){
+    background-color: plum;
+}
+Main li:hover{
+    background-color: darkblue;
+}
+Section input:focus{
+    background-color: cornflowerblue;
+}
+article p:nth-child(3){
+    color: chocolate;
+}
+article h2:first-child{
+    color: burlywood;
+}
+article p:last-child{
+    color: brown;
+}
+/* Pseudo Element Selector */
+#divh1{
+    text-align: center;
+}
+div{
+    background-color: indianred;
+}
+div p{
+    text-indent: 50px;
+    text-align: justify;
+}
+div p::first-letter{
+    font-size: 40px;
+}
+div p::first-line{
+    background-color: yellow;
+    font-style: italic;
+}
+div ::selection{
+    background-color: pink;
+    color: white;
+}
+div h1::after{
+    content : "***";
+    color : pink;
+}
+div h1::before{
+    content : "###";
+    color : pink;
+}
+div>input::placeholder{
+    text-align: center;
+    color: hotpink;
+    text-transform: capitalize;
+}
+div>ul>li::marker{
+    color : pink;
+}
+/* Combination of Pseudo Element and Pseudo Class */
+div>ul>li:nth-child(2n)::marker{
+    color: indigo;
+}
+div>ul>li:nth-child(2n+1)::marker{
+    color: pink;
+}
+/* Attribute Selector */
+div>input[type="number"]{
+    background-color: olivedrab;
+}
+div>input[type="email"]{
+    background-color: darkcyan;
+}

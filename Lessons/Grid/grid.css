@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+section{
+    background-color: orange;
+    display: grid;
+    grid-template-columns: 200px 100px 300px;
+    grid-template-rows: 200px 100px 200px 50px;
+    justify-content: center;
+    align-content: center;
+    height: 100vh;
+}
+/* div:nth-child(2n){
+    background-color: green;
+}
+div:nth-child(2n+1){
+    background-color: yellow;
+} */
+div:nth-of-type(2n){
+    background-color: greenyellow;
+}
+div:nth-of-type(2n+1){
+    background-color: cyan;
+}

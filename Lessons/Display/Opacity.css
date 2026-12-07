@@ -1,0 +1,37 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* h1{
+    display: none;
+    visibility: hidden;
+    opacity: 0;
+    &:hover{
+        opacity: 1;
+        background-color: orange;
+    }
+}
+div{
+    background-color: blue;
+}
+div>h3{
+    background-color: rgba(255, 0, 191, 0.685);
+}
+div>h2{
+    background-color: rgba(238, 130, 238, 0.671);
+} */
+ body{
+    height: 100vh;
+    background-image: url(./src/images.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+ }
+ section{
+    min-height: 100vh;
+    background-color: rgba(33, 129, 161, 0.486);
+    &:hover{
+        background-color: transparent;
+    }
+ }

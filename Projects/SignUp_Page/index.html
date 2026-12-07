@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>signup</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #dbe4e4; /* Light greenish-grey background */
+    }
+
+    .signup-card {
+      background-color: #e5eceb;
+      width: 360px;
+      padding: 35px 30px;
+      border-radius: 18px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 800;
+      color: #555e5e;
+      letter-spacing: 0.5px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      font-style: italic;
+      color: #6d7776;
+      margin-top: 6px;
+      margin-bottom: 22px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #555e5e;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px 14px;
+      font-size: 13px;
+      color: #333;
+      background-color: #eef3f2;
+      border: 1.5px solid #8c9897;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus {
+      border-color: #555e5e;
+      background-color: #ffffff;
+    }
+
+    input::placeholder {
+      color: #9aa5a4;
+      font-size: 12px;
+    }
+
+    .btn-signup {
+      width: 100%;
+      padding: 11px;
+      margin-top: 10px;
+      background-color: #6f7878;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-signup:hover {
+      background-color: #5b6464;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 18px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #5c6665;
+    }
+
+    .footer a {
+      color: #5c6665;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="signup-card">
+    <h1 class="title">signup</h1>
+    <p class="subtitle">signup to myapp</p>
+
+    <form action="#" method="POST">
+      <div class="form-group">
+        <label for="name">NAME</label>
+        <input type="text" id="name" name="name" placeholder="your name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email" placeholder="your email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">PASSWORD</label>
+        <input type="password" id="password" name="password" placeholder="your password" required />
+      </div>
+
+      <button type="submit" class="btn-signup">signup</button>
+    </form>
+
+    <div class="footer">
+      <span>Already Have An Account?</span>
+      <a href="#">LOGIN</a>
+    </div>
+  </div>
+
+</body>
+</html>

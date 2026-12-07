@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+section{
+    background-color: green;
+    display: grid;
+    /* justify-content: center;
+    align-content: center; */
+    place-content: center;
+    height: 100vh;
+    grid-template-rows: repeat(3,50px);
+    grid-template-columns: 100px 300px 250px;
+}
+header{
+    /* grid-column: 3;
+    grid-row: 2; */
+    grid-column: span 3;
+    background-color: lime;
+}
+aside{
+    grid-row: span 2;
+    background-color: darkolivegreen;
+}
+main{
+    background-color: lawngreen;
+}
+div{
+    background-color: forestgreen;
+}
+footer{
+    grid-column: span 2;
+    background-color: olivedrab;
+}
+header,aside,main,div,footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+}

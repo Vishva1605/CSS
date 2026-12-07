@@ -1,0 +1,23 @@
+#name{
+    text-align: center;
+    text-transform: lowercase;
+    text-transform: capitalize;
+    text-decoration: underline;
+    text-decoration-style: double;
+    text-decoration-color: yellow;
+}
+#title{
+    color: darkred;
+    text-align: center;
+    font-size: 50px;
+    letter-spacing: 4px;
+    word-spacing: 30px;
+    text-transform: capitalize;
+    text-shadow: -5px -10px 5px black; 
+    /* x axis y axis blur color */
+}
+#sentence{
+    word-spacing: 4px;
+    text-align: justify;
+    text-indent: 50px;
+}

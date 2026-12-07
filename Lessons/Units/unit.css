@@ -1,0 +1,40 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* absolute and relative */
+/* absolute  -> px,cm,mm, it wont depends on parent and screen */
+/* relative -> rem,em,%,vh,vw,vmin,vmax it will depend on parent and screen in a parent*/
+div{
+    background-color: orange;
+    /* width: 3cm; */
+    /* width: 10mm; */
+    /* width: 10px; */
+    /* font-size: 100px; */
+    width: 300px;
+}
+h1{
+    color: wheat;
+    /* font-size: 1rem; // 16px 2rem=32px*/
+    /* do not depend on parent tag */
+    /* depends on root tag */
+    /* if root tag is 50px then rem default value changes from 16px to 50px */
+    /* font-size: 1em; // 16px 2em=32px */ 
+    /* parent font size is 50px so 1em value also changed to 50px */
+    /* font-size: 2em; */
+    /* font-size: 1rem; */
+    background-color: black;
+    /* width: 50%; */
+    /* percentage depends on parent tag */
+    /* width: 50vw; */
+    /* width depends on screen size */
+    /* height: 50vh; */
+    /* height depends on screen size */
+    /* in vh and vw you want to take min value means vmin */
+    /* in vh and vw you want to take max value means vmax */
+}
+html{
+    /* font-size: 50px; */
+    background-color: bisque;
+}

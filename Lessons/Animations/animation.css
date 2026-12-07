@@ -1,0 +1,108 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+header{
+    background:linear-gradient(plum,lightblue);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.box1{
+    height: 350px;
+    width: 350px;
+    border: 4px solid white;
+}
+.box2{
+    height: 350px;
+    width: 350px;
+    border: 4px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.circle{
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    border: 4px solid white;
+    background-color: hotpink;
+    animation: rotatebox 1s linear infinite;
+}
+.circle2{
+    height: 150px;
+    width: 150px;
+    border-top: 2px solid yellowgreen;
+    border-bottom: 2px solid yellowgreen;
+    border-radius: 50%;
+    animation: rotateborder 1s linear infinite;
+}
+@keyframes rotatebox {
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+@keyframes rotateborder {
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+main{
+    background: linear-gradient(plum,lightblue);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.orbit{
+    border: 2px solid white;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    animation: rotatebox 2s linear infinite;
+}
+.planet{
+    border: 2px solid white;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+.right{
+    display: flex;
+    height: 400px;
+    width: 400px;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+.dot{
+    height: 60px;
+    width: 60px;
+    border: 3px solid white;
+    border-radius: 50%;
+    animation: up_down 2s ease-in infinite alternate;
+}
+#dot1{
+    background-color: red;
+}
+#dot2{
+    background-color: blue;
+    animation-delay: 0.1s;
+}
+#dot3{
+    background-color: yellow;
+    animation-delay: 0.2s;
+}
+#dot4{
+    background-color: green;
+    animation-delay: 0.3s;
+}
+#dot5{
+    background-color: orange;
+    animation-delay: 0.4s;
+}
+@keyframes up_down {
+    from{transform: translateY(-70px)}
+    to{transform: translateY(70px);}
+}

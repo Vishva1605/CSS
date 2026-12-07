@@ -1,0 +1,14 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+img{
+    /* position: static; it is defalt for position */
+    /* position: relative; it occupies the space for the img and also moves the image but it will not move paragraph, if we scroll image is gone */
+    /* position: absolute; it doesnt occupies the space for the img and also moves the image but it will not move paragraph, if we scroll image is gone */
+    /* position: fixed; it  doesnt occupies the space for the image and it is similar to sticky but we scroll the image will be there */
+    /* position: sticky; it occupies the space for the image and if we scroll the image is fixed on screen  top and left is mandatory*/
+    top: 100px;
+    left: 100px;
+}

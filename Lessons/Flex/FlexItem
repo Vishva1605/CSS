@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+section{
+    display: flex;
+    background-color: orange;
+    flex-direction: column;
+}
+#div1{
+    order: 3;
+    background-color: green;
+    /* width: 200px; */
+    flex-basis: 200px;
+    /* flex basis wrks as width for row and height for column */
+}
+#div2{
+    order: 2;
+    background-color: lightblue;
+    /* width: 350px; */
+    flex-basis: 350px;
+}
+#div3{
+    order: 1;
+    background-color: rebeccapurple;
+    /* width: 500px; */
+    flex-basis: 500px;
+}

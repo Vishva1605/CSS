@@ -1,0 +1,29 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+    padding: 2rem;
+}
+body{
+    background-color: bisque;
+    position: relative;
+    height: 200vh;
+}
+main{
+    background-color: violet;
+    position: relative;
+}
+section{
+    background-color: lightblue;
+    position: relative;
+}
+article{
+    background-color: lightpink;
+    position: sticky;
+}
+div{
+    background-color: lightgreen;
+    /* absoute depends on ancestors under one condition ancestors should not have static property */
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}

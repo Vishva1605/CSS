@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.title{
+    margin: 20px;
+    letter-spacing: 0.5px;
+}
+.subtitle{
+    margin: 20px;
+    letter-spacing: 0.5px;
+}
+.snacks{
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+}
+section{
+    background-color: white;
+    padding: 20px;
+    margin:20px;
+    text-align: center;
+    width: 30%;
+}
+img{
+    height: 50%;
+    width: 50%;
+    border-radius: 50%;
+}
+p{
+    font-size: x-large;
+}

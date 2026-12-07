@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+/* div{
+    background-color: lightsalmon;
+    &:hover p{
+        display: block;
+        background-color: pink;
+    }
+}
+p{
+    display: none;
+} */
+/* hover is used to control both parent and their child */
+/* div:hover h1{
+    background-color: red;
+    display: block;
+}
+div>h1{
+    display: none;
+} */
+nav{
+    background-color:black;
+}
+nav>ul{
+    display: flex;
+    list-style-type: none;
+}
+a{
+    display: block;
+    color: white;
+    font-size: 700;
+    text-decoration: none;
+    padding: 1rem;
+    text-transform: uppercase;
+    /* vertical space is not wrk for inline elements. so we have to change it to display block */
+    &:hover{
+        background-color: darkred;
+        color: black;
+    }
+}
+#menu{
+    background-color: aqua;
+    list-style-type: none;
+    display: none;
+    position: absolute;
+}
+#drop:hover #menu{
+    display: block;
+}
